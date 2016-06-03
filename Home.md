@@ -1,1 +1,1 @@
-Welcome to the Summer-Research wiki!
+The purpose of this project is to retrofit a Spectronic 20 with a modern computing system.
