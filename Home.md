@@ -11,7 +11,7 @@ The instrument works by sending light from a source through several lenses into 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Figure_1_Colorimeter_Cat_no33-29-40_p3.tif/lossy-page1-1485px-Figure_1_Colorimeter_Cat_no33-29-40_p3.tif.jpg)
 Figure 1-Optical Diagram3
  
-I propose to replace the photodetector with a TSL2591 photodetector module that is compatible with the Raspberry Pi.4 Figure 2 provides a detailed diagram of the TSL2591 sensor.This module will plug straight into the Raspberry Pi alllowing for easy incoperation and is compatible with the Raspberry Pi computing system.
+I propose to replace the photodetector with a TSL2591 photodetector module that is compatible with the Raspberry Pi.(4) Figure 2 provides a detailed diagram of the TSL2591 sensor.This module will plug straight into the Raspberry Pi alllowing for easy incoperation and is compatible with the Raspberry Pi computing system.
 
 ![](https://cdn-shop.adafruit.com/1200x900/1980-01.jpg)
 Figure 2- TSL25914 
